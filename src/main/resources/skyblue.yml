@@ -1,0 +1,9 @@
+fontSize: 14
+fontFamily: "Consolas"
+
+backgroundColour: "#EAF4FA"
+foregroundColour: "#1E1F22"
+caretColour: "#007ACC"
+enableHighLightCurrentLine: true
+HighLightColour: "#D0E7F5"
+syntaxStyle: "txt"

@@ -1,0 +1,12 @@
+# Configurations for TextEditor
+
+fontSize: 14
+fontFamily: "Consolas"
+
+backgroundColour: "#FAFAFA"
+foregroundColour: "#2E2E2E"
+caretColour: "#007ACC"
+enableHighLightCurrentLine: true
+HighLightColour: "#E6F2FA"
+syntaxStyle: "txt"
+

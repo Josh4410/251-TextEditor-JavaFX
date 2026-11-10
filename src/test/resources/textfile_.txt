@@ -1,0 +1,4 @@
+Hello World!
+This is just testing standard text input from a standard text file.
+Even though this is a .txt file although the program should be able to be able
+to read sourcecode files as well.

@@ -1,0 +1,32 @@
+name: Test JavaFX Maven App on Linux
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Install Maven and Xvfb
+        run: sudo apt-get update && sudo apt-get install -y maven xvfb
+
+      - name: Build with Maven (Linux JavaFX, headless via Xvfb)
+        run: |
+          xvfb-run --auto-servernum --server-args="-screen 0 1024x768x24" \
+            mvn -B clean test -Djavafx.platform=linux -Dprism.order=sw
+
+      - name: Run JavaFX App with Xvfb (headless, 20s max)
+        run: |
+          xvfb-run --auto-servernum --server-args="-screen 0 1024x768x24" \
+            timeout 20s mvn -B javafx:run -Djavafx.platform=linux || echo "Run step timed out"

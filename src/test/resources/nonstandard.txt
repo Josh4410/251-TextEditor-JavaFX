@@ -1,0 +1,5 @@
+Hello. This is a test to test whether the file IO can read non standard unicode texts.
+This includes emojis and accents.
+The 🐶 tried to 🍽️ the 🐱!
+Test accents:
+JavaFX ist äußerst umständlich zu verwenden und ziemlich ätzend.
